@@ -4,7 +4,10 @@
 
 
 <!-- 🌐 banners Premium GitHub Profile (Starter Enterprise Edition) -->
-
+<p align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&height=300&color=gradient&text=Ramu%20Gupta&textBg=false&fontAlign=49" alt="Ramu Gupta">
+</p>
+<p align="center"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&width=435&lines=Full++Stack+Developer;React+%2B+GSAP+Animation;Responsive+and+Optimized;Modern+and+Preformance+Based" alt="webDeveloperRamu" /></p>
 
 
 # About
@@ -22,16 +25,16 @@ Full Stack Developer focused on building scalable, responsive web applications u
 # Tech Stack
 
 ## Languages
-<img src="https://skillicons.dev/icons?i=js,cpp,c,python"/>
+<img src="https://skillicons.dev/icons?i=js,cpp,c,ts"/>
 
 ## Frontend
-<img src="https://skillicons.dev/icons?i=react,html,css,tailwind,vite"/>
+<img src="https://skillicons.dev/icons?i=react,html,css,tailwind,nextjs,materialui"/>
 
 ## Backend & Databases
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb"/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql"/>
 
 ## Cloud & Tools
-<img src="https://skillicons.dev/icons?i=git,github,vercel,netlify,postman,vscode"/>
+<img src="https://skillicons.dev/icons?i=git,github,vercel,figma,postman,vscode,docker"/>
 
 ---
 
