@@ -1,5 +1,18 @@
-## Hi there 👋
+## Hi 👋 I'm Ramu Gupta
 
+### Full Stack Developer
+
+🚀 Building scalable web applications
+
+💼 1.6+ Years Hands-on Experience
+
+🌍 India 8081186483
+
+📫 ramugupta808118@gmail.com
+
+<!-- 🌐 Portfolio -->
+
+💻 Open to Full Time Opportunities
 <!--
 **webDeveloperRamu/webDeveloperRamu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
