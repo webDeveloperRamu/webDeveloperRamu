@@ -1,29 +1,151 @@
-## Hi 👋 I'm Ramu Gupta
+# 👋 Ramu Gupta
 
-### Full Stack Developer
+> **MERN Stack Developer**
 
-🚀 Building scalable web applications
 
-💼 1.6+ Years Hands-on Experience
-
-🌍 India +91 8081186483
-
-📫 ramugupta808118@gmail.com
-
-<!-- 🌐 Portfolio -->
+<!-- 🌐 banners Premium GitHub Profile (Starter Enterprise Edition) -->
 
 
 
+# About
 
+Full Stack Developer focused on building scalable, responsive web applications using the MERN stack. Passionate about modern UI engineering, animations with GSAP, and continuously improving software craftsmanship.
 
-## About Me
+**Open To**
+- Freelance Projects
+- Open Source
+- Full Stack Opportunities
+- AI Learning Collaborations
 
-I am a Full Stack Developer with 1.6 years of practical experience building scalable web applications.
+---
 
-I specialize in frontend engineering, backend APIs, databases, authentication, and cloud deployment.
+# Tech Stack
 
-I enjoy solving real-world problems through clean architecture and modern JavaScript technologies.
+## Languages
+<img src="https://skillicons.dev/icons?i=js,cpp,c,python"/>
 
+## Frontend
+<img src="https://skillicons.dev/icons?i=react,html,css,tailwind,vite"/>
+
+## Backend & Databases
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb"/>
+
+## Cloud & Tools
+<img src="https://skillicons.dev/icons?i=git,github,vercel,netlify,postman,vscode"/>
+
+---
+
+# AI / ML Expertise
+
+| Domain | Proficiency | Details |
+|---|---|---|
+| Prompt Engineering | Learning | In Progress |
+| LLM Integration | Learning | In Progress |
+| AI Web Apps | Learning | In Progress |
+
+---
+
+# Featured Projects
+
+<details>
+<summary><b>Animated Website</b></summary>
+
+| Item | Details |
+|---|---|
+| Stack | Next.js, GSAP |
+| Scale | Personal |
+| Performance | Optimized |
+| Impact | Portfolio |
+| Repository | https://github.com/webDeveloperRamu/fizzi |
+
+Modern Website clone focused on animation and performance.
+</details>
+
+<details>
+<summary><b>Chat Application</b></summary>
+
+MERN-based real time chat application.
+</details>
+
+<details>
+<summary><b>Others </b></summary>
+
+Built with Next to gain expreties into modern web technologies.
+</details>
+
+---
+
+# 💼 Experience
+
+### Software Developer | Sagenext Infotech
+**Feb 2024 – Sep 2025 (1.6+ Years)**
+
+- Built scalable web applications using **Next.js** and the **MERN Stack**.
+- Developed responsive and reusable UI components.
+- Designed secure REST APIs with JWT authentication.
+- Optimized application performance and code quality.
+- Contributed to MVP planning, development, testing, and deployment.
+
+### Key Contributions
+- 🔐 Authentication & Authorization
+- 📱 Responsive UI Development
+- 📊 Deployment & Production Support
+- 💬 Real-Time Ticket Application
+- 🔗 REST APIs
+- 🚀 Deployment
+- ⚡ Performance Optimization
+
+**Freelance Web Developer** *(In Progress)*
+
+- 🌐 Portfolio Websites
+- Building websites for clients
+- React development
+- MERN applications
+
+---
+<!-- 
+# Achievements
+
+| Recognition | Details |
+|---|---|
+| 250 Days of Code | Completed |
+| MERN Projects | Multiple |
+
+--- -->
+<!-- github analytics -->
+
+# Current Focus
+
+```yaml
+Learning:
+  - AI
+  - Next.js
+  - Nest.js
+
+Building:
+  - CRM 
+  - MERN Projects
+
+Exploring:
+  - Agentic AI
+
+OpenTo:
+  - Full Time
+  - Freelance
+```
+
+---
+
+# Connect
+
+- GitHub: https://github.com/webDeveloperRamu
+- LinkedIn: In Progress
+- Portfolio: In Progress
+- Gmail: ramugupta808118@gmail.com
+
+---
+
+> "Build software that solves real problems."
 
 
 
